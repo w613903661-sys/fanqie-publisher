@@ -2,9 +2,9 @@
 
 这是番茄发布助手的官方发布页。这里只提供官方安装包和强制更新信息。
 
-当前版本：1.1.0
+当前版本：1.1.1
 
-下载：[番茄发布助手 1.1.0](https://github.com/w613903661-sys/fanqie-publisher/releases/download/v1.1.0/fanqie-publisher-setup-1.1.0.exe)
+下载：[番茄发布助手 1.1.1](https://github.com/w613903661-sys/fanqie-publisher/releases/download/v1.1.1/fanqie-publisher-setup-1.1.1.exe)
 
 ## 使用说明
 
